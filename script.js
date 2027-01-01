@@ -54,3 +54,8 @@ function github(){
       let github2 = prompt("Enter Your Github ID")
       console.log(github);
 }
+
+function happay(){
+     let happyyear = prompt("Enter The Date");
+     console.log("hooo hooo happy new year " + happyyear);
+}

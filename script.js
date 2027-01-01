@@ -57,5 +57,5 @@ function github(){
 
 function happay(){
      let happyyear = prompt("Enter The Date");
-     console.log("hooo hooo happy new year " + happyyear);
+     alert("happy New Year " + happyyear);
 }
